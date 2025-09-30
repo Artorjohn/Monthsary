@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hiiiiiii</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="Lil Eddie - Statue (Lyrics).mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- PAGE 1: Ask for Name -->
+  <div id="page1" class="container active">
+    <img src="bubududu-panda.gif" alt="bubududu">
+    <h1>Who are you po?</h1>
+    <form id="nameForm">
+      <input type="text" id="name" name="name" placeholder="Enter your name po please" required>
+      <button type="submit">Pa submit po</button>
+    </form>
+  </div>
+
+  <!-- PAGE 2: Greeting -->
+  <div id="page2" class="container">
+    <img src="snoopy.gif" alt="snoopy">
+    <h2>YEHEYY! IT'S YOU, <span id="userName">!</span></h2>
+    <p>I have something to tell you , can you proceed po ba?</p>
+    <p>I know we're together right now and hihihihi just know that I'mm so happy right now</p>
+    <button onclick="alertBeforeLetter()">Hihi, sige na po, wala naman ibang button</button>
+  </div>
+
+  <!-- PAGE 3: Long Letter with Typing Effect -->
+  <div id="page3" class="container">
+    <h2>Hi, baby,</h2>
+    <p id="letter"></p>
+    <br>
+    <button onclick="showPage('page1')">Back to Start</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
